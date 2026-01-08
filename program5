@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Semantic HTML Example</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <!-- Site Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Main Article -->
+    <article id="articles">
+      <header>
+        <h1>Understanding Semantic HTML</h1>
+        <p>Published on <time datetime="2026-01-08">January 8, 2026</time></p>
+      </header>
+
+      <!-- Article Sections -->
+      <section>
+        <h2>What is Semantic HTML?</h2>
+        <p>
+          Semantic HTML uses meaningful tags to clearly describe the structure
+          and purpose of web content.
+        </p>
+      </section>
+
+      <section>
+        <h2>Why It Matters</h2>
+        <p>
+          It improves accessibility, SEO, and code readability for developers.
+        </p>
+      </section>
+    </article>
+
+    <!-- Sidebar Content -->
+    <aside>
+      <h3>Related Links</h3>
+      <ul>
+        <li><a href="#">HTML5 Specification</a></li>
+        <li><a href="#">Accessibility Guidelines</a></li>
+        <li><a href="#">SEO Best Practices</a></li>
+      </ul>
+    </aside>
+
+  </main>
+
+  <!-- Page Footer -->
+  <footer>
+    <p>&copy; 2026 Semantic Web Tutorial</p>
+    <p><a href="#contact">Contact Us</a></p>
+  </footer>
+
+</body>
+</html>

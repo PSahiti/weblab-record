@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+    <h2>Form Validation Using JavaScript</h2>
+
+    <form onsubmit="return validateForm()">
+
+        Username:
+        <input type="text" id="username" oninput="checkUsername()">
+        <br><br>
+
+        Password:
+        <input type="password" id="password">
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <script>
+        // oninput event
+        function checkUsername() {
+            let user = document.getElementById("username").value;
+            if (user.length < 3) {
+                alert("Username must be at least 3 characters");
+            }
+        }
+
+        // onsubmit event
+        function validateForm() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user === "") {
+                alert("Username cannot be empty");
+                return false;
+            }
+
+            if (pass.length < 6) {
+                alert("Password must be at least 6 characters");
+                return false;
+            }
+
+            alert("Form submitted successfully!");
+            return true;
+        }
+    </script>
+
+</body>
+</html>

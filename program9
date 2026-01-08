@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Mobile-First Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* ===== CSS RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* ===== BASE (MOBILE-FIRST) STYLES ===== */
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    nav {
+      background: #222;
+      color: #fff;
+      padding: 1rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin-top: 0.5rem;
+    }
+
+    nav li {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    main {
+      padding: 1rem;
+    }
+
+    article {
+      margin-bottom: 1.5rem;
+    }
+
+    section {
+      margin-top: 1rem;
+    }
+
+    aside {
+      background: #f4f4f4;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* ===== TABLET (≥ 600px) ===== */
+    @media (min-width: 37.5rem) {
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      nav ul {
+        display: flex;
+        gap: 1rem;
+        margin-top: 0;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 1.5rem;
+      }
+    }
+
+    /* ===== DESKTOP (≥ 900px) ===== */
+    @media (min-width: 56.25rem) {
+      body {
+        font-size: 1.1rem;
+      }
+
+      main {
+        max-width: 70rem;
+        margin: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h1>My Website</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <article>
+      <h2>Responsive Design</h2>
+
+      <section>
+        <p>
+          This page uses mobile-first CSS, flexible units, and media queries
+          to adapt to different screen sizes.
+        </p>
+      </section>
+
+      <section>
+        <p>
+          Resize the browser to see how the layout changes for tablets and desktops.
+        </p>
+      </section>
+    </article>
+
+    <aside>
+      <h3>Sidebar</h3>
+      <p>Additional information or links go here.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Responsive Design Demo</p>
+  </footer>
+
+</body>
+</html>

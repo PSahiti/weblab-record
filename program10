@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Div and Span Layout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* ===== BASE STYLES ===== */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      background-color: #333;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    /* ===== NAVIGATION ===== */
+    .nav {
+      background-color: #555;
+      padding: 0.75rem;
+      text-align: center;
+    }
+
+    .nav span {
+      color: white;
+      margin: 0 1rem;
+      cursor: pointer;
+    }
+
+    /* ===== MAIN LAYOUT ===== */
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 1rem;
+      gap: 1rem;
+    }
+
+    .content {
+      flex: 2;
+      background: white;
+      padding: 1rem;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: #e0e0e0;
+      padding: 1rem;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 1rem;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+
+    /* ===== SPAN STYLING ===== */
+    .highlight {
+      color: #007acc;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h1>My Website</h1>
+  </div>
+
+  <div class="nav">
+    <span>Home</span>
+    <span>About</span>
+    <span>Contact</span>
+  </div>
+
+  <div class="container">
+    <div class="content">
+      <h2>Main Content</h2>
+      <p>
+        This layout uses <span class="highlight">div</span> elements for structure
+        and <span class="highlight">span</span> elements for inline styling.
+      </p>
+      <p>
+        Divs create sections, while spans style specific words or phrases.
+      </p>
+    </div>
+
+    <div class="sidebar">
+      <h3>Sidebar</h3>
+      <p>Additional information appears here.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2026 Div & Span Layout</p>
+  </div>
+
+</body>
+</html>
